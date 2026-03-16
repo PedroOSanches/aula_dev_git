@@ -1,3 +1,6 @@
-while True:
+import random
+cont = 1
+while cont != 5:
     print("Hello, World!")
-    break
+    cont = random.randint(1, 6)
+    
